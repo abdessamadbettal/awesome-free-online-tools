@@ -82,6 +82,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 
 ## Career & writing
 
+- [EulogyFor Free Funeral Poems & Speech Templates](https://eulogyfor.com/funeral-poems) - Free browser library of memorial poems, funeral welcome speeches, and eulogy templates with no sign-up.
 - **[OpenResume](https://www.open-resume.com)** — Open-source resume builder and ATS-readiness checker.
 - **[Hemingway Editor](https://hemingwayapp.com)** — Highlights hard-to-read sentences and passive voice so you can tighten your writing.
 - **[Cviya](https://cviya.com)** — Free CV builder with drag-and-drop editing, live preview and ATS-friendly PDF/PNG export in five languages.
