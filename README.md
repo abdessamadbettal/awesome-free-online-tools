@@ -45,6 +45,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 
 ## Security & secrets
 
+- **[ALink Password Generator](https://tools.alinkgram.com/password-generator/)** — Generate passwords or word-based passphrases in the browser without an account.
 - **[Have I Been Pwned](https://haveibeenpwned.com)** — Check whether your email or password has appeared in a known data breach.
 - **[encrypt.tools](https://encrypt.tools)** — 62 cryptography tools: AES-256, RSA/ECC key generation, SHA/BLAKE hashing, HMAC, PGP and classical ciphers.
 - **[apikey.tools](https://apikey.tools)** — 64 tools for API keys, tokens and secrets: key generation, JWT/HMAC debugging, secret scanning and `.env` / Kubernetes config output.
