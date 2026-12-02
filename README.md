@@ -38,6 +38,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 ## Data, APIs & testing
 
 - **[Mockaroo](https://mockaroo.com)** — Generate realistic mock datasets and export to CSV, JSON, SQL and Excel.
+- **[DataSimula](https://datasimula.com/)** — Generate linked invoices and line items from a repeatable seed, then export them as CSV, JSON, JSONL or SQLite SQL.
 - **[JSONPlaceholder](https://jsonplaceholder.typicode.com)** — Free fake REST API for testing and prototyping front-end code.
 - **[JSON Crack](https://jsoncrack.com)** — Visualize JSON, YAML and CSV as interactive node graphs.
 - **[Hoppscotch](https://hoppscotch.io)** — Open-source, in-browser API client for REST, GraphQL and WebSocket requests.
