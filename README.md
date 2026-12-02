@@ -57,6 +57,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[tldraw](https://tldraw.com)** — Fast, collaborative infinite canvas for drawing and diagramming.
 - **[Coolors](https://coolors.co)** — Generate, tweak and save color palettes in seconds.
 - **[remove.bg](https://remove.bg)** — Remove the background from any photo automatically.
+- **[MoKhames Background Remover](https://mokhames.com/en/tools/remove-background/)** — Free background remover that runs entirely in the browser (on-device AI model); the image is never uploaded to a server, with no sign-up and no watermark.
 - **[collage.tools](https://collage.tools)** — Grid collages, seamless Instagram carousels, before/after sliders and moodboards with color-palette extraction.
 - **[favicon.tools](https://favicon.tools)** — Generate a full favicon set from an image, emoji or text, convert an existing logo, or audit what a live site serves.
 - **[Arabify](https://arabify.io)** — Arabic calligraphy generator and logo maker with authentic Kufic, Naskh, Diwani and Nastaliq styles.
