@@ -85,6 +85,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[OpenResume](https://www.open-resume.com)** — Open-source resume builder and ATS-readiness checker.
 - **[Hemingway Editor](https://hemingwayapp.com)** — Highlights hard-to-read sentences and passive voice so you can tighten your writing.
 - **[Cviya](https://cviya.com)** — Free CV builder with drag-and-drop editing, live preview and ATS-friendly PDF/PNG export in five languages.
+- **[WordMeasure](https://wordmeasure.com)** — Free word and character counter that counts in the browser, with reading time, readability, platform limits and text to speech. No sign up.
 
 ## Contributing
 
