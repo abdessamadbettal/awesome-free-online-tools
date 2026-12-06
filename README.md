@@ -19,6 +19,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 
 ## Developer utilities
 
+- **[FreeSoftis](https://freesoftis.com)** — 664 free, no-sign-up online tools and calculators for developers, finance, PDF, writing and everyday tasks.
 - **[CyberChef](https://gchq.github.io/CyberChef/)** — The "cyber Swiss Army knife": a huge, chainable toolbox for encoding, encryption, compression and data analysis.
 - **[IT Tools](https://it-tools.tech)** — Open-source collection of everyday developer utilities — converters, generators and formatters — in one clean interface.
 - **[DevDocs](https://devdocs.io)** — Fast, searchable, offline-capable API documentation for dozens of languages and frameworks in a single tab.
