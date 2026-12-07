@@ -15,6 +15,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
   - [QR \& business cards](#qr--business-cards)
   - [Time \& date](#time--date)
   - [Career \& writing](#career--writing)
+  - [Social media](#social-media)
   - [Contributing](#contributing)
 
 ## Developer utilities
@@ -85,6 +86,10 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[OpenResume](https://www.open-resume.com)** — Open-source resume builder and ATS-readiness checker.
 - **[Hemingway Editor](https://hemingwayapp.com)** — Highlights hard-to-read sentences and passive voice so you can tighten your writing.
 - **[Cviya](https://cviya.com)** — Free CV builder with drag-and-drop editing, live preview and ATS-friendly PDF/PNG export in five languages.
+
+## Social media
+
+- **[Facebook Without Account](https://facebookwithoutaccount.com/)** — Free anonymous Facebook viewer for browsing public profiles, posts, photos, and reels, with video download support and no sign-up.
 
 ## Contributing
 
