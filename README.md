@@ -67,6 +67,8 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[Stirling PDF](https://stirlingpdf.io)** — Open-source, self-hostable toolkit covering 50+ PDF operations.
 - **[split.tools](https://split.tools)** — Split images into grids, PDFs by page range, audio on the waveform and video on a timeline.
 
+- **[Paper Generator](https://paper-generator.com)** — Generate 1:1 true-scale printable graph, dot-grid, isometric, music staff, and handwriting PDFs for A4 and US Letter in the browser.
+
 ## QR & business cards
 
 - **[QRCode Monkey](https://www.qrcode-monkey.com)** — Custom QR codes with logos, colors and high-resolution export.
