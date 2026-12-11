@@ -66,6 +66,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[PDF24 Tools](https://tools.pdf24.org)** — Free suite for merging, splitting, converting and compressing PDFs.
 - **[Stirling PDF](https://stirlingpdf.io)** — Open-source, self-hostable toolkit covering 50+ PDF operations.
 - **[split.tools](https://split.tools)** — Split images into grids, PDFs by page range, audio on the waveform and video on a timeline.
+- **[JLPT Read Worksheet Generator](https://jlptread.com/words/worksheet)** — Generate printable Japanese kana and kanji practice PDF worksheets with stroke order and custom vocabulary, no signup required.
 
 ## QR & business cards
 
