@@ -59,6 +59,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[remove.bg](https://remove.bg)** — Remove the background from any photo automatically.
 - **[collage.tools](https://collage.tools)** — Grid collages, seamless Instagram carousels, before/after sliders and moodboards with color-palette extraction.
 - **[favicon.tools](https://favicon.tools)** — Generate a full favicon set from an image, emoji or text, convert an existing logo, or audit what a live site serves.
+- **[Refto Explore](https://refto.one/explore)** — Free curated gallery of real website designs with full-page screenshots, section breakdowns and DESIGN.md specs — no sign-up required.
 - **[Arabify](https://arabify.io)** — Arabic calligraphy generator and logo maker with authentic Kufic, Naskh, Diwani and Nastaliq styles.
 
 ## PDF & files
