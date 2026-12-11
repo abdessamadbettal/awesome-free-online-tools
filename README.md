@@ -72,6 +72,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[QRCode Monkey](https://www.qrcode-monkey.com)** — Custom QR codes with logos, colors and high-resolution export.
 - **[qrfast.io](https://qrfast.io)** — QR codes for links, WiFi, vCards, PDFs, WhatsApp and crypto, with styling and PNG/SVG/JPEG/WEBP export.
 - **[cartevisite.io](https://cartevisite.io)** — Double-sided business card maker with full typography control, logo import and a built-in QR flow.
+- **[QR Code Shed](https://qrcodeshed.com/bulk-qr-code-generator/)** — Turn a CSV of links into separately named QR images or a printable A4 sheet.
 
 ## Time & date
 
