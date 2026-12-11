@@ -65,6 +65,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 
 - **[PDF24 Tools](https://tools.pdf24.org)** — Free suite for merging, splitting, converting and compressing PDFs.
 - **[Stirling PDF](https://stirlingpdf.io)** — Open-source, self-hostable toolkit covering 50+ PDF operations.
+- **[MediaTranscode2](https://mediatranscode.vercel.app/)** — Convert MP4, MOV, and MKV clips to MP4 and preview or download the result without signing in.
 - **[split.tools](https://split.tools)** — Split images into grids, PDFs by page range, audio on the waveform and video on a timeline.
 
 ## QR & business cards
