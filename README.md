@@ -42,6 +42,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[JSON Crack](https://jsoncrack.com)** — Visualize JSON, YAML and CSV as interactive node graphs.
 - **[Hoppscotch](https://hoppscotch.io)** — Open-source, in-browser API client for REST, GraphQL and WebSocket requests.
 - **[faker.tools](https://faker.tools)** — 79 synthetic data generators with seed-reproducible output and ready seed scripts for SQL, JSON, CSV and GraphQL.
+- **[Audio Latency Test](https://audiolatencytest.cc)** — Measure Bluetooth headphone delay, A/V lip-sync offset in milliseconds and stereo L/R channels right in the browser.
 
 ## Security & secrets
 
@@ -60,6 +61,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[collage.tools](https://collage.tools)** — Grid collages, seamless Instagram carousels, before/after sliders and moodboards with color-palette extraction.
 - **[favicon.tools](https://favicon.tools)** — Generate a full favicon set from an image, emoji or text, convert an existing logo, or audit what a live site serves.
 - **[Arabify](https://arabify.io)** — Arabic calligraphy generator and logo maker with authentic Kufic, Naskh, Diwani and Nastaliq styles.
+- **[Normal Map Generator](https://normalmapgenerator.cc)** — Free browser-based PBR texture generator with live 3D preview for OpenGL/DirectX normal, height, roughness and AO maps.
 
 ## PDF & files
 
@@ -85,6 +87,8 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[OpenResume](https://www.open-resume.com)** — Open-source resume builder and ATS-readiness checker.
 - **[Hemingway Editor](https://hemingwayapp.com)** — Highlights hard-to-read sentences and passive voice so you can tighten your writing.
 - **[Cviya](https://cviya.com)** — Free CV builder with drag-and-drop editing, live preview and ATS-friendly PDF/PNG export in five languages.
+- **[AI to Human Text Converter](https://aitohumantext.cc)** — Highlights 70+ robotic AI writing cliches and compares side-by-side rewrites locally with no sign-up.
+- **[Navy Eval Writer](https://navyevalwriter.cc)** — Free NAVPERS 1616/26 Block 43 evaluation writer and 18-line eNAVFIT character checker for US Navy Sailors.
 
 ## Contributing
 
