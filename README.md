@@ -89,7 +89,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 
 ## Social media
 
-- **[Facebook Without Account](https://facebookwithoutaccount.com/)** — Free anonymous Facebook viewer for browsing public profiles, posts, photos, and reels, with video download support and no sign-up.
+- **[PeekVoya](https://peekvoya.com/)** — Free anonymous Facebook viewer for browsing public profiles, posts, photos, and reels, with video download support and no sign-up.
 
 ## Contributing
 
