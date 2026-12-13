@@ -14,6 +14,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
   - [PDF \& files](#pdf--files)
   - [QR \& business cards](#qr--business-cards)
   - [Time \& date](#time--date)
+  - [Calculators](#calculators)
   - [Career \& writing](#career--writing)
   - [Contributing](#contributing)
 
@@ -61,6 +62,8 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[favicon.tools](https://favicon.tools)** — Generate a full favicon set from an image, emoji or text, convert an existing logo, or audit what a live site serves.
 - **[Arabify](https://arabify.io)** — Arabic calligraphy generator and logo maker with authentic Kufic, Naskh, Diwani and Nastaliq styles.
 
+- **[Pixel Tools Hub](https://huain12.github.io/pixel-tools/)** — 60 free image and design tools that run in the browser, including resizing, cropping, compression, and background removal, with no sign-up.
+
 ## PDF & files
 
 - **[PDF24 Tools](https://tools.pdf24.org)** — Free suite for merging, splitting, converting and compressing PDFs.
@@ -79,6 +82,10 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[World Time Buddy](https://www.worldtimebuddy.com)** — Compare time zones side by side and find meeting times across cities.
 - **[worldclock.tools](https://worldclock.tools)** — Live local time for 34,043 cities, a cross-timezone meeting planner and 36 converters and timers.
 - **[duration.tools](https://duration.tools)** — 32 calculators for shifts, timesheets, business days, SMPTE timecode, cron and running pace.
+
+## Calculators
+
+- **[Ultimate Calculator Pro](https://huain12.github.io/calculator/)** — 150+ free calculators for finance, health, math, and everyday use, including scientific, BMI, loan, and percentage calculators, with no sign-up.
 
 ## Career & writing
 
