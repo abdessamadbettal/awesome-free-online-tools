@@ -85,7 +85,8 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[OpenResume](https://www.open-resume.com)** — Open-source resume builder and ATS-readiness checker.
 - **[Hemingway Editor](https://hemingwayapp.com)** — Highlights hard-to-read sentences and passive voice so you can tighten your writing.
 - **[Cviya](https://cviya.com)** — Free CV builder with drag-and-drop editing, live preview and ATS-friendly PDF/PNG export in five languages.
+-  **[Best IG Captions Font Generator](https://bestigcaptions.com/instagram-font-generator/)** — Convert text into 150 copy and paste font styles for Instagram bios and captions.
 
 ## Contributing
 
-Found a free tool that belongs here? Open a pull request. Keep it free (or with a genuinely useful free tier), keep the description to one concrete line, and add it to the right section.
+Found a free tool that belongs here? Open a pull request. Keep it free (or with a genuinely useful free tier), keep the description to one concrete line, and add it to the right section. **[Best IG Captions Font Generator](https://bestigcaptions.com/instagram-font-generator/)** — Convert text into 150 copy and paste font styles for Instagram bios and captions.Best IG Captions Font Generator](https://bestigcaptions.com/instagram-font-generator/)** — Convert text into 150 copy and paste font styles for Instagram bios and captions.Best
