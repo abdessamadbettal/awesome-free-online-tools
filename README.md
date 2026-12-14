@@ -67,6 +67,8 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[Stirling PDF](https://stirlingpdf.io)** — Open-source, self-hostable toolkit covering 50+ PDF operations.
 - **[split.tools](https://split.tools)** — Split images into grids, PDFs by page range, audio on the waveform and video on a timeline.
 
+- **[V U This](https://vuthis.com/display-pdf-on-tv)** — Show a PDF on a TV or projector and turn pages from your phone without mirroring your screen.
+
 ## QR & business cards
 
 - **[QRCode Monkey](https://www.qrcode-monkey.com)** — Custom QR codes with logos, colors and high-resolution export.
