@@ -23,6 +23,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[IT Tools](https://it-tools.tech)** — Open-source collection of everyday developer utilities — converters, generators and formatters — in one clean interface.
 - **[DevDocs](https://devdocs.io)** — Fast, searchable, offline-capable API documentation for dozens of languages and frameworks in a single tab.
 - **[regex101](https://regex101.com)** — Build and debug regular expressions with live match highlighting and a breakdown of every token.
+- [DoneInTab Regex Tester](https://doneintab.com/developer-tools/regex-tester) — Test JavaScript regular expressions with live match highlighting, capture groups and browser-local processing.
 - **[crontab.guru](https://crontab.guru)** — Translate any cron schedule expression into plain English as you type.
 - **[explainshell](https://explainshell.com)** — Paste a shell command and see what every flag and argument actually does.
 - **[transform.tools](https://transform.tools)** — Convert between formats: JSON to TypeScript, CSS to JS, GraphQL to code and many more.
