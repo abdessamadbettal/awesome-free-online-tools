@@ -48,6 +48,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[Have I Been Pwned](https://haveibeenpwned.com)** — Check whether your email or password has appeared in a known data breach.
 - **[encrypt.tools](https://encrypt.tools)** — 62 cryptography tools: AES-256, RSA/ECC key generation, SHA/BLAKE hashing, HMAC, PGP and classical ciphers.
 - **[apikey.tools](https://apikey.tools)** — 64 tools for API keys, tokens and secrets: key generation, JWT/HMAC debugging, secret scanning and `.env` / Kubernetes config output.
+- **[AutoCat Terminal](https://autocatsol.com)** — 176 free Solana safety tools in the browser — mint and freeze authority, LP burn vs lock state, bundle and cluster maps, plus a checksum verifier — with no wallet connection and no sign-up.
 
 ## Design & images
 
