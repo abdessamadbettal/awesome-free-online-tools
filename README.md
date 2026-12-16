@@ -63,6 +63,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 
 ## PDF & files
 
+- **[ScanMaster](https://scanmaster.site)** — 238 free PDF and image tools that run entirely in the browser — merge, split, compress, convert and OCR documents with no signup, no uploads and no watermark.
 - **[PDF24 Tools](https://tools.pdf24.org)** — Free suite for merging, splitting, converting and compressing PDFs.
 - **[Stirling PDF](https://stirlingpdf.io)** — Open-source, self-hostable toolkit covering 50+ PDF operations.
 - **[split.tools](https://split.tools)** — Split images into grids, PDFs by page range, audio on the waveform and video on a timeline.
