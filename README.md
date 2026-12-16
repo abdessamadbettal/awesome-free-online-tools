@@ -15,6 +15,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
   - [QR \& business cards](#qr--business-cards)
   - [Time \& date](#time--date)
   - [Career \& writing](#career--writing)
+  - [Calculators](#calculators)
   - [Contributing](#contributing)
 
 ## Developer utilities
@@ -85,6 +86,10 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[OpenResume](https://www.open-resume.com)** — Open-source resume builder and ATS-readiness checker.
 - **[Hemingway Editor](https://hemingwayapp.com)** — Highlights hard-to-read sentences and passive voice so you can tighten your writing.
 - **[Cviya](https://cviya.com)** — Free CV builder with drag-and-drop editing, live preview and ATS-friendly PDF/PNG export in five languages.
+
+## Calculators
+
+- **[SoldFetch eBay Fee & Profit Calculator](https://soldfetch.com/tools/ebay-fee-profit-calculator)** — Estimates eBay selling fees, profit, and break-even price from sale price, costs, and shipping.
 
 ## Contributing
 
