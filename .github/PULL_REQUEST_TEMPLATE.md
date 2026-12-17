@@ -11,3 +11,7 @@
 - [ ] The description says what it does, with no marketing words
 
 **Are you affiliated with this tool?** <!-- yes / no -->
+
+---
+
+⭐ *Not required:* if you find this list useful, a star helps more people discover it, including your tool once it's listed. It has no effect on review.

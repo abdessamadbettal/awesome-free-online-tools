@@ -1,0 +1,35 @@
+name: Welcome new pull requests
+
+# pull_request_target runs with this repo's token so it can comment on PRs from forks.
+# It never checks out or runs the PR's code, which keeps it safe.
+on:
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  welcome:
+    if: github.event.pull_request.user.login != 'abdessamadbettal' && github.event.pull_request.user.type != 'Bot'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const pr = context.payload.pull_request;
+            const guide = 'https://github.com/abdessamadbettal/awesome-free-online-tools/blob/main/CONTRIBUTING.md';
+            const body = [
+              `Thanks for the suggestion, @${pr.user.login}! 🙌`,
+              '',
+              `New tools are reviewed in batches, so it may take a few weeks. To speed things up, check that your PR follows the [contribution guidelines](${guide}): one tool, one line, no marketing words.`,
+              '',
+              'While you wait: if you find this list useful, a ⭐ helps more people discover it, including your tool once it is listed. Completely optional, and it has no effect on review.',
+            ].join('\n');
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: pr.number,
+              body,
+            });
