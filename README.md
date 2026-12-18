@@ -37,6 +37,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[decoder.tools](https://decoder.tools)** — Decoders and parsers for Base64, JWT, hex, URLs, X.509 certificates and classical ciphers.
 - **[slug.tools](https://slug.tools)** — Slug generator, bulk CSV slugifier, UTM builder, URL parser and SERP preview.
 
+- **[DevCfg Tools](https://devcfg.com/tools)** — AI-powered online toolkit: audio transcription, OCR text extraction from images, Markdown-to-Word/PDF conversion and natural-language spreadsheet querying. Free, no signup.
 ## Code images & snippets
 
 - **[Carbon](https://carbon.now.sh)** — Create and share images of your source code with editor themes and window styling.
