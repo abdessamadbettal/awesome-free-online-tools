@@ -1,0 +1,22 @@
+name: Check links
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # every Monday
+  pull_request:
+    paths: ["README.md"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          # 403/429 are accepted because many sites block CI bots
+          args: --no-progress --max-retries 2 --accept 200..=299,403,429 README.md
+          fail: true
