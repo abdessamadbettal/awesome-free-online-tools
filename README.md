@@ -92,6 +92,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[OpenResume](https://www.open-resume.com)** — Open-source resume builder and ATS-readiness checker.
 - **[Hemingway Editor](https://hemingwayapp.com)** — Highlights hard-to-read sentences and passive voice so you can tighten your writing.
 - **[Cviya](https://cviya.com)** — CV builder with live preview and ATS-friendly PDF export in five languages.
+- **[ToolsQSSQ](https://toolsqssq.com)** — 27 free browser-based calculators for take-home pay, salary conversions, freelance fees, and more.
 
 ## Related lists
 
