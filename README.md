@@ -59,6 +59,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 
 ## Design & images
 
+- **[SharkFoto PES Viewer](https://sharkfoto.com/free-tools/embroidery/pes-viewer/)** — Preview Brother PES embroidery files in a browser and inspect the stitch pattern before sewing.
 - **[Photopea](https://photopea.com)** — Full image editor in the browser that opens and edits PSD, XCF and Sketch files.
 - **[Squoosh](https://squoosh.app)** — Compress and convert images with a live before/after comparison, from the Chrome team.
 - **[Excalidraw](https://excalidraw.com)** — Hand-drawn-style whiteboard for diagrams, wireframes and quick sketches.
