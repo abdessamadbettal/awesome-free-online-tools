@@ -92,6 +92,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[OpenResume](https://www.open-resume.com)** — Open-source resume builder and ATS-readiness checker.
 - **[Hemingway Editor](https://hemingwayapp.com)** — Highlights hard-to-read sentences and passive voice so you can tighten your writing.
 - **[Cviya](https://cviya.com)** — CV builder with live preview and ATS-friendly PDF export in five languages.
+- **[HeavyToolz Word Counter](https://heavytoolz.com/tools/word-counter)** — Count words and characters in typed or pasted text as you write.
 
 ## Related lists
 
