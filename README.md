@@ -68,6 +68,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[collage.tools](https://collage.tools)** — Grid collages, Instagram carousels, before/after sliders and moodboards.
 - **[favicon.tools](https://favicon.tools)** — Generate a full favicon set from an image, emoji or text, or audit what a live site serves.
 - **[Arabify](https://arabify.io)** — Arabic calligraphy and logo maker in Kufic, Naskh, Diwani and Nastaliq styles.
+- **[Vimzify Image Metadata Remover](https://vimzify.com/tools/image-metadata-remover)** — Strip EXIF, GPS and camera metadata from photos locally in your browser, with no sign-up.
 
 ## PDF & files
 
