@@ -68,6 +68,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[collage.tools](https://collage.tools)** — Grid collages, Instagram carousels, before/after sliders and moodboards.
 - **[favicon.tools](https://favicon.tools)** — Generate a full favicon set from an image, emoji or text, or audit what a live site serves.
 - **[Arabify](https://arabify.io)** — Arabic calligraphy and logo maker in Kufic, Naskh, Diwani and Nastaliq styles.
+- **[Free Tools Hub Image Compressor](https://free-tools-hub-umer.netlify.app/image-compressor/)** — Compress, resize and convert JPG, PNG and WebP images in your browser — no sign-up, no ads.
 
 ## PDF & files
 
