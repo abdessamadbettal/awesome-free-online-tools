@@ -71,6 +71,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 
 ## PDF & files
 
+- **[Docfaro](https://docfaro.com/)** — Read electronic invoices such as UBL, Peppol and XRechnung in your browser.
 - **[PDF24 Tools](https://tools.pdf24.org)** — Free suite for merging, splitting, converting and compressing PDFs.
 - **[Stirling PDF](https://stirlingpdf.io)** — Open-source, self-hostable toolkit covering 50+ PDF operations.
 - **[split.tools](https://split.tools)** — Split images into grids, PDFs by page range, audio on a waveform and video on a timeline.
