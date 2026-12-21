@@ -79,6 +79,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 
 - **[QRCode Monkey](https://www.qrcode-monkey.com)** — Custom QR codes with logos, colors and high-resolution export.
 - **[cartevisite.io](https://cartevisite.io)** — Double-sided business card maker with logo import and a QR code option.
+- **[Eskillsfy QR](https://qrcode.eskillsfy.com)** — Static QR codes for links, Wi-Fi, UPI and contact cards, made in the browser with no account.
 
 ## Time & date
 
