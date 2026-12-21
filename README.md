@@ -56,6 +56,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[Have I Been Pwned](https://haveibeenpwned.com)** — Check whether your email or password has appeared in a known data breach.
 - **[encrypt.tools](https://encrypt.tools)** — In-browser AES, RSA/ECC key generation, SHA/BLAKE hashing, HMAC and PGP.
 - **[apikey.tools](https://apikey.tools)** — Generate API keys and secrets, debug JWT/HMAC, and scan text for leaked secrets.
+-  **[HackerMe](https://hackerme.ai/)** — Scans a website from the outside and explains findings and fixes in plain language.
 
 ## Design & images
 
