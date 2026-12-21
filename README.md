@@ -74,6 +74,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[PDF24 Tools](https://tools.pdf24.org)** — Free suite for merging, splitting, converting and compressing PDFs.
 - **[Stirling PDF](https://stirlingpdf.io)** — Open-source, self-hostable toolkit covering 50+ PDF operations.
 - **[split.tools](https://split.tools)** — Split images into grids, PDFs by page range, audio on a waveform and video on a timeline.
+- **[Merge PPT Online](https://aippt.org/merge-ppt)** — Combine several PowerPoint files into one editable presentation in your browser, no upload.
 
 ## QR & business cards
 
