@@ -68,6 +68,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[collage.tools](https://collage.tools)** — Grid collages, Instagram carousels, before/after sliders and moodboards.
 - **[favicon.tools](https://favicon.tools)** — Generate a full favicon set from an image, emoji or text, or audit what a live site serves.
 - **[Arabify](https://arabify.io)** — Arabic calligraphy and logo maker in Kufic, Naskh, Diwani and Nastaliq styles.
+- **[UtilNest Exam Photo Resizer](https://utilnest.in/category/government/government-exam-photo)** — Resize photos and signatures to the pixel and KB limits of Indian exam forms like SSC, NEET and IBPS.
 
 ## PDF & files
 
