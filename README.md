@@ -93,6 +93,8 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[Hemingway Editor](https://hemingwayapp.com)** — Highlights hard-to-read sentences and passive voice so you can tighten your writing.
 - **[Cviya](https://cviya.com)** — CV builder with live preview and ATS-friendly PDF export in five languages.
 
+- **[Instagram Username Generator](https://toolsbazaar.netlify.app/tools/instagram-username-generator/)** — Generate unique Instagram username ideas instantly in your browser, free with no signup needed.
+
 ## Related lists
 
 - [Awesome Free Tools for Developers](https://github.com/abdessamadbettal/awesome-free-tools) — Developer-focused tools, including desktop apps and free hosting.
