@@ -36,6 +36,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[transform.tools](https://transform.tools)** — Convert between formats: JSON to TypeScript, CSS to JS, GraphQL to code and more.
 - **[decoder.tools](https://decoder.tools)** — Decoders and parsers for Base64, JWT, hex, URLs, X.509 certificates and classical ciphers.
 - **[slug.tools](https://slug.tools)** — Slug generator, bulk CSV slugifier, UTM builder, URL parser and SERP preview.
+- **[XXF MP4 to HLS](https://xxf.app/tools/video-to-m3u8/)** — Turn a short MP4 into a ZIP of an M3U8 playlist and TS segments for HLS playback tests.
 
 ## Code images & snippets
 
