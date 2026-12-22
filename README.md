@@ -94,6 +94,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[Hemingway Editor](https://hemingwayapp.com)** — Highlights hard-to-read sentences and passive voice so you can tighten your writing.
 - **[Cviya](https://cviya.com)** — CV builder with live preview and ATS-friendly PDF export in five languages.
 - **[Arabizi](https://arabizi.io)** — Virtual Arabic keyboard that converts Latin-script Arabizi into Arabic as you type, with automatic vowels.
+- **[Second Summit Offer Comparison](https://secondsummit.ai/tools/offer-comparison/)** — Compare pay, bonuses, equity and benefits across up to three job offers.
 
 ## Related lists
 
