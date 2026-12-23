@@ -81,6 +81,10 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[QRCode Monkey](https://www.qrcode-monkey.com)** — Custom QR codes with logos, colors and high-resolution export.
 - **[cartevisite.io](https://cartevisite.io)** — Double-sided business card maker with logo import and a QR code option.
 
+## Calculators
+
+- **[Roof Cost Data](https://roofcostdata.com/roof-replacement-cost-calculator)** — Estimate US roof replacement cost ranges by roof area, material, location and tear-off choice without creating an account.
+
 ## Time & date
 
 - **[time.is](https://time.is)** — Exact current time anywhere, with time-zone detail for any city.
