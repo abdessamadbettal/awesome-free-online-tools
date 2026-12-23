@@ -75,6 +75,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[PDF24 Tools](https://tools.pdf24.org)** — Free suite for merging, splitting, converting and compressing PDFs.
 - **[Stirling PDF](https://stirlingpdf.io)** — Open-source, self-hostable toolkit covering 50+ PDF operations.
 - **[split.tools](https://split.tools)** — Split images into grids, PDFs by page range, audio on a waveform and video on a timeline.
+- **[Filz Online File Uploader](https://filz.io/file-upload)** — Upload files or folders and get one link recipients can open without signing in.
 
 ## QR & business cards
 
