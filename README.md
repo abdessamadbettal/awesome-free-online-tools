@@ -68,6 +68,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[collage.tools](https://collage.tools)** — Grid collages, Instagram carousels, before/after sliders and moodboards.
 - **[favicon.tools](https://favicon.tools)** — Generate a full favicon set from an image, emoji or text, or audit what a live site serves.
 - **[Arabify](https://arabify.io)** — Arabic calligraphy and logo maker in Kufic, Naskh, Diwani and Nastaliq styles.
+- **[Khatly](https://khatly.com)** — Arabic calligraphy generator with 28 typefaces, full diacritics, gradients and vector export.
 
 ## PDF & files
 
@@ -92,6 +93,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[OpenResume](https://www.open-resume.com)** — Open-source resume builder and ATS-readiness checker.
 - **[Hemingway Editor](https://hemingwayapp.com)** — Highlights hard-to-read sentences and passive voice so you can tighten your writing.
 - **[Cviya](https://cviya.com)** — CV builder with live preview and ATS-friendly PDF export in five languages.
+- **[Arabizi](https://arabizi.io)** — Virtual Arabic keyboard that converts Latin-script Arabizi into Arabic as you type, with automatic vowels.
 - **[Bewerbungsfoto Check](https://www.profilfoto-ki.de/tools/bewerbungsfoto-check/)** — Checks resolution, format, brightness, colour cast and background of a job application photo locally; German interface.
 
 ## Related lists
