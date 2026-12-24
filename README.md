@@ -99,6 +99,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 
 - [Awesome Free Tools for Developers](https://github.com/abdessamadbettal/awesome-free-tools) — Developer-focused tools, including desktop apps and free hosting.
 - [Awesome Arabic Tools](https://github.com/abdessamadbettal/awesome-arabic-tools) — Tools and libraries built for Arabic and right-to-left text.
+- [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local WASM audio pitch (±12 semitones, 432 Hz), key, and pitch-locked BPM (0.5x–2.0x) studio with WAV/MP3 export and zero uploads.
 
 ## Contributing
 
