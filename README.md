@@ -95,6 +95,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[Cviya](https://cviya.com)** — CV builder with live preview and ATS-friendly PDF export in five languages.
 - **[Arabizi](https://arabizi.io)** — Virtual Arabic keyboard that converts Latin-script Arabizi into Arabic as you type, with automatic vowels.
 
+- **[Spelling Bee Solver](https://spellingbeeanswerstoday.com/solver/)** — Free solver for the NYT Spelling Bee: enter the day's letters to find valid words, hints and pangrams, and build English vocabulary and spelling.
 ## Related lists
 
 - [Awesome Free Tools for Developers](https://github.com/abdessamadbettal/awesome-free-tools) — Developer-focused tools, including desktop apps and free hosting.
