@@ -59,6 +59,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 
 ## Design & images
 
+- **[Picslimly](https://picslimly.com/)** — Free browser-based image compressor, target-KB reducer (50KB/200KB), batch ZIP tool, and watermark remover with zero server uploads.
 - **[Photopea](https://photopea.com)** — Full image editor in the browser that opens and edits PSD, XCF and Sketch files.
 - **[Squoosh](https://squoosh.app)** — Compress and convert images with a live before/after comparison, from the Chrome team.
 - **[Excalidraw](https://excalidraw.com)** — Hand-drawn-style whiteboard for diagrams, wireframes and quick sketches.
