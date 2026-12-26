@@ -69,7 +69,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[favicon.tools](https://favicon.tools)** — Generate a full favicon set from an image, emoji or text, or audit what a live site serves.
 - **[Arabify](https://arabify.io)** — Arabic calligraphy and logo maker in Kufic, Naskh, Diwani and Nastaliq styles.
 - **[Khatly](https://khatly.com)** — Arabic calligraphy generator with 28 typefaces, full diacritics, gradients and vector export.
--  **[PixelShrink](https://www.pixelshrink.app)** — Compress, resize, crop and convert images locally in the browser, with exact KB size targets and no uploads.
+- **[PixelShrink](https://www.pixelshrink.app)** — Compress, resize, crop and convert images locally in the browser, with exact KB size targets and no uploads.
 
 ## PDF & files
 
