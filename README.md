@@ -50,6 +50,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[JSON Crack](https://jsoncrack.com)** — Visualize JSON, YAML and CSV as interactive node graphs.
 - **[Hoppscotch](https://hoppscotch.io)** — Open-source, in-browser API client for REST, GraphQL and WebSocket requests.
 - **[faker.tools](https://faker.tools)** — Seed-reproducible fake data, with ready seed scripts for SQL, JSON, CSV and GraphQL.
+- **[ControllerTest](https://controllertest.com/tools/)** - Free browser controller diagnostics.
 
 ## Security & secrets
 
