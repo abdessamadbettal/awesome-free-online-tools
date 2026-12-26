@@ -95,6 +95,8 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[Cviya](https://cviya.com)** — CV builder with live preview and ATS-friendly PDF export in five languages.
 - **[Arabizi](https://arabizi.io)** — Virtual Arabic keyboard that converts Latin-script Arabizi into Arabic as you type, with automatic vowels.
 
+- **[Instagram Username Generator](https://toolsbazaar.netlify.app/tools/instagram-username-generator/)** — Generate unique Instagram username ideas instantly in your browser, free with no signup needed.
+
 ## Related lists
 
 - [Awesome Free Tools for Developers](https://github.com/abdessamadbettal/awesome-free-tools) — Developer-focused tools, including desktop apps and free hosting.
