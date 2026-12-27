@@ -71,6 +71,8 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 
 ## PDF & files
 
+- [NOVIP](https://novip.site/en) - 106 free browser tools for students: PDF merge/split/compress, PDF to Word, image compression to target KB, OCR; no sign-up or watermark, local processing.
+
 - **[PDF24 Tools](https://tools.pdf24.org)** — Free suite for merging, splitting, converting and compressing PDFs.
 - **[Stirling PDF](https://stirlingpdf.io)** — Open-source, self-hostable toolkit covering 50+ PDF operations.
 - **[split.tools](https://split.tools)** — Split images into grids, PDFs by page range, audio on a waveform and video on a timeline.
