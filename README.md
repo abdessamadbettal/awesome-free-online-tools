@@ -36,6 +36,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[transform.tools](https://transform.tools)** — Convert between formats: JSON to TypeScript, CSS to JS, GraphQL to code and more.
 - **[decoder.tools](https://decoder.tools)** — Decoders and parsers for Base64, JWT, hex, URLs, X.509 certificates and classical ciphers.
 - **[slug.tools](https://slug.tools)** — Slug generator, bulk CSV slugifier, UTM builder, URL parser and SERP preview.
+- **[WebToolkit Pro](https://wtkpro.site)** — 160 free developer tools (formatters, converters, validators) that run entirely in the browser.
 
 ## Code images & snippets
 
