@@ -65,6 +65,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[tldraw](https://tldraw.com)** — Fast, collaborative infinite canvas for drawing and diagramming.
 - **[Coolors](https://coolors.co)** — Generate, tweak and save color palettes in seconds.
 - **[remove.bg](https://remove.bg)** — Remove the background from any photo automatically.
+- **[EmoteMaker GIF Background Remover](https://emotemaker.app/gif-background-remover/)** — Remove solid backgrounds frame by frame from animated GIFs in the browser, keeping transparency and zero watermark.
 - **[collage.tools](https://collage.tools)** — Grid collages, Instagram carousels, before/after sliders and moodboards.
 - **[favicon.tools](https://favicon.tools)** — Generate a full favicon set from an image, emoji or text, or audit what a live site serves.
 - **[Arabify](https://arabify.io)** — Arabic calligraphy and logo maker in Kufic, Naskh, Diwani and Nastaliq styles.
