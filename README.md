@@ -75,6 +75,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[PDF24 Tools](https://tools.pdf24.org)** — Free suite for merging, splitting, converting and compressing PDFs.
 - **[Stirling PDF](https://stirlingpdf.io)** — Open-source, self-hostable toolkit covering 50+ PDF operations.
 - **[split.tools](https://split.tools)** — Split images into grids, PDFs by page range, audio on a waveform and video on a timeline.
+- **[Saturalabs Audio Compressor](https://www.saturalabs.com/audio-compressor)** — Convert short WAV or compatible M4A recordings to MP3 locally and compare actual file sizes; no account or audio upload.
 
 ## QR & business cards
 
