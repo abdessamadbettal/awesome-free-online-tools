@@ -94,6 +94,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[Hemingway Editor](https://hemingwayapp.com)** — Highlights hard-to-read sentences and passive voice so you can tighten your writing.
 - **[Cviya](https://cviya.com)** — CV builder with live preview and ATS-friendly PDF export in five languages.
 - **[Arabizi](https://arabizi.io)** — Virtual Arabic keyboard that converts Latin-script Arabizi into Arabic as you type, with automatic vowels.
+- **[KeyBench](https://typingtestfree.online/)** — Free typing test that measures WPM, accuracy, consistency and weak keys in the browser, with no signup required.
 
 ## Related lists
 
