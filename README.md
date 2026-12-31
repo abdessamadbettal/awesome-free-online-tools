@@ -75,6 +75,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[PDF24 Tools](https://tools.pdf24.org)** — Free suite for merging, splitting, converting and compressing PDFs.
 - **[Stirling PDF](https://stirlingpdf.io)** — Open-source, self-hostable toolkit covering 50+ PDF operations.
 - **[split.tools](https://split.tools)** — Split images into grids, PDFs by page range, audio on a waveform and video on a timeline.
+- **[ExportFixer](https://tanglement.ai/export-fixer/?utm_source=awesome-free-online-tools&utm_medium=directory&utm_campaign=places-1231)** — Writes dates and GPS from Snapchat, Google Takeout and iCloud exports back into photos. 500 files free.
 
 ## QR & business cards
 
