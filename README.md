@@ -88,6 +88,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[World Time Buddy](https://www.worldtimebuddy.com)** — Compare time zones side by side and find meeting times across cities.
 - **[worldclock.tools](https://worldclock.tools)** — Local time for any city, a cross-timezone meeting planner, and time converters.
 - **[duration.tools](https://duration.tools)** — Calculators for shifts, timesheets, business days, timecode and running pace.
+- **[Adawati Age Calculator](https://adawati.space/age-calculator.html)** — Exact age in years, months, days and hours, with Gregorian and Hijri dates; also in Arabic.
 
 ## Career & writing
 
