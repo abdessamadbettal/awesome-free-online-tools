@@ -70,6 +70,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[Arabify](https://arabify.io)** — Arabic calligraphy and logo maker in Kufic, Naskh, Diwani and Nastaliq styles.
 - **[Khatly](https://khatly.com)** — Arabic calligraphy generator with 28 typefaces, full diacritics, gradients and vector export.
 - **[SEGV Piano](https://segvpiano.com/)** — Turn a picture or MIDI file into falling piano notes, play it in the browser, and save it as a video.
+- **[ExactGIF](https://exactgif.com/)** — Turn a video into a GIF under a chosen file size while keeping selected settings like frame rate fixed.
 
 ## PDF & files
 
