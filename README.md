@@ -37,6 +37,8 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[decoder.tools](https://decoder.tools)** — Decoders and parsers for Base64, JWT, hex, URLs, X.509 certificates and classical ciphers.
 - **[slug.tools](https://slug.tools)** — Slug generator, bulk CSV slugifier, UTM builder, URL parser and SERP preview.
 
+- **[MD Convert Paste to Markdown](https://mdconvert.net/paste-to-markdown)** — Convert copied web rich text, lists, links and simple tables into Markdown in the browser.
+
 ## Code images & snippets
 
 - **[Carbon](https://carbon.now.sh)** — Create and share images of your source code with editor themes and window styling.
