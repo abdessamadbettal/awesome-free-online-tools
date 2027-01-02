@@ -36,6 +36,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[transform.tools](https://transform.tools)** — Convert between formats: JSON to TypeScript, CSS to JS, GraphQL to code and more.
 - **[decoder.tools](https://decoder.tools)** — Decoders and parsers for Base64, JWT, hex, URLs, X.509 certificates and classical ciphers.
 - **[slug.tools](https://slug.tools)** — Slug generator, bulk CSV slugifier, UTM builder, URL parser and SERP preview.
+- **[SPF, DKIM and DMARC checker](https://outreach2day.com/tools/spf-dkim-dmarc-checker)** — Check a domain's SPF, DKIM, DMARC and MX records, with a pass, warning or fail for each.
 
 ## Code images & snippets
 
