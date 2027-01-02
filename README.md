@@ -37,6 +37,8 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 - **[decoder.tools](https://decoder.tools)** — Decoders and parsers for Base64, JWT, hex, URLs, X.509 certificates and classical ciphers.
 - **[slug.tools](https://slug.tools)** — Slug generator, bulk CSV slugifier, UTM builder, URL parser and SERP preview.
 
+- **[ProCraft](https://procraft-9lw.pages.dev)** — 55 free web tools that run entirely in your browser: JSON, text, encoding, colors, developer tools and more, with no sign-in and no tracking.
+
 ## Code images & snippets
 
 - **[Carbon](https://carbon.now.sh)** — Create and share images of your source code with editor themes and window styling.
