@@ -80,6 +80,7 @@ Every entry is reviewed by hand against the [inclusion rules](CONTRIBUTING.md#wh
 ## QR & business cards
 
 - **[QRCode Monkey](https://www.qrcode-monkey.com)** — Custom QR codes with logos, colors and high-resolution export.
+- **[WhiteLabelSaaS Margin Calculator](https://whitelabelsaas.io/calculator)** — Free browser-based reseller margin and break-even calculator for agencies comparing white-label SaaS wholesale vs retail pricing.
 - **[cartevisite.io](https://cartevisite.io)** — Double-sided business card maker with logo import and a QR code option.
 
 ## Time & date
